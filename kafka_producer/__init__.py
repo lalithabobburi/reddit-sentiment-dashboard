@@ -1,0 +1,1 @@
+from kafka_producer.reddit_producer import run_producer, simulate_post

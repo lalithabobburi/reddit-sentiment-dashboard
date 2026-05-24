@@ -1,0 +1,1 @@
+from mongodb_utils.mongo_client import load_sentiment_data

@@ -1,0 +1,1 @@
+from spark_processor.sentiment_processor import run_processor, enrich_post, analyze_sentiment

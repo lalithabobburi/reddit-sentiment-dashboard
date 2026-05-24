@@ -1,0 +1,3 @@
+# This directory holds runtime data files (auto-generated, not tracked in git)
+# - stream_buffer.jsonl       — raw posts from producer
+# - processed_sentiment.jsonl — enriched posts from processor

@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/*.jsonl
+data/*.json
+/tmp/spark_checkpoint/
+*.egg-info/
+dist/
+build/
+.DS_Store

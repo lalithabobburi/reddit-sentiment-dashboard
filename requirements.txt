@@ -1,0 +1,16 @@
+kafka-python==2.0.2
+praw==7.7.1
+textblob==0.17.1
+pymongo==4.6.1
+streamlit==1.31.1
+pandas==2.1.4
+plotly==5.18.0
+python-dotenv==1.0.0
+pyspark==3.5.0
+faust-streaming==0.10.14
+vaderSentiment==3.3.2
+faker==22.2.0
+schedule==1.2.1
+requests==2.31.0
+numpy==1.26.3
+altair==5.2.0
